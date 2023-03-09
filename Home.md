@@ -34,8 +34,16 @@ Nesse Endpoint, temos as informações sobre os pedidos feitos, entre aqueles j�
 
 MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente?Cpf={coloque aqui o cpf do cliente a ser removidoo}'
 
-Por meio do método Delete, no Endpoint descrito acima e usando o cpf do cliente que deve ser removido como parâmetro de query string na url, iremos remover da Base o cliente correspondente. A inexistência de um cliente com o Cpf informado será marcada pelo código de resposta 500 no servidor.
+Por meio do método Delete, no Endpoint descrito acima e usando o cpf do cliente que deve ser removido como parâmetro de query string na url, iremos remover da Base o cliente correspondente. Em caso de sucesso, o servidor retorna código 200. A inexistência de um cliente com o Cpf informado será marcada pelo código de resposta 500 no servidor.
+
+![image](https://user-images.githubusercontent.com/127382489/224059955-26ebb2d6-cce1-4952-882d-e043687e3111.png)
+
 
 * Exclusão de pedidos 
 
-MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao?Cpf={coloque aqui o ID do pedido a ser removido}'
+MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao?idPedido={coloque aqui o ID do pedido a ser removido}'
+
+Por meio do método Delete, no Endpoint descrito acima e usando o ID do pedido que deve ser removido como parâmetro de query string na url, iremos remover da Base o pedido correspondente. Em caso de sucesso, o servidor retorna código 200. A inexistência de um pedido com o Id informado será marcada pelo código de resposta 500 no servidor.
+
+![image](https://user-images.githubusercontent.com/127382489/224061277-03f0cd74-79d1-4c2c-b70c-1f53f55b3975.png)
+
