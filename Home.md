@@ -47,3 +47,12 @@ Por meio do método Delete, no Endpoint descrito acima e usando o ID do pedido q
 
 ![image](https://user-images.githubusercontent.com/127382489/224061277-03f0cd74-79d1-4c2c-b70c-1f53f55b3975.png)
 
+* Atualização de informações cadastradas do Cliente
+
+MÉTODO PUT - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente'
+
+Nesse caso, além do Método e do Endpoint, precisaremos incorporar um body ao Request, no formato application/json. O Cpf do cliente cujos dados serão atualizados constará nesse body, sendo o identificador da tupla que deve ser atualizada. Todos os dados passados no Body Request serão entendidos como os novos dados que devem ser associados àquele cliente, conforme mostra o print abaixo, em que foi atualizado o whatsapp do cliente de CPF 09523326635:
+
+![image](https://user-images.githubusercontent.com/127382489/224065145-1b2e7d46-3277-4ca3-bc35-75cc4630997f.png)
+
+
