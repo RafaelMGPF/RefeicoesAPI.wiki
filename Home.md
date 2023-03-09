@@ -12,6 +12,19 @@ Por meio desse Endpoint, é retornada em formato Json a lista com todos os clien
 
 ![image](https://user-images.githubusercontent.com/127382489/224045720-1a048850-bd87-4d19-97b0-e361eb0fdb5f.png)
 
+* Sobre as opções de refeição servidas na rede.
 
+MÉTODO GET - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao'
 
+São disponibilizadas nesse Endpoint informações acerca das opções de prato que constam no cardápio da rede atualmente. Observe o identificador de cada refeição, dado que esse identificador será usado em alguns métodos que manipulam os pedidos dos clientes. As informações trazidas no formato Json são: identificador do prato, nome do prato, preço, proteína e acompanhamento.
+
+![image](https://user-images.githubusercontent.com/127382489/224048309-fb6bf74d-3a97-4bf4-acfc-711e3bf230b8.png)
+
+* Sobre os pedidos:
+
+MÉTODO GET - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Pedido'
+
+Nesse Endpoint, temos as informações sobre os pedidos feitos, entre aqueles já concluídos ou em andamento. Todo pedido pertence, obrigatoriamente, a um único cliente cadastrado na plataforma, identificado pelo 'cpfCliente' no Json. Ainda, todo pedido precisa conter, necessariamente, uma das refeições disponibilizadas no cardápio.
+
+![image](https://user-images.githubusercontent.com/127382489/224049683-da8403b6-0df2-48a4-9696-457221c5efc8.png)
 
