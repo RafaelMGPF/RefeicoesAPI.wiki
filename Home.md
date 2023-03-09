@@ -30,7 +30,12 @@ Nesse Endpoint, temos as informações sobre os pedidos feitos, entre aqueles j�
 
 2. Manipulação dos dados de negócio
 
-* Exclusão no Banco de Dados
+* Exclusão de clientes no Banco de Dados
 
-Método DELETE - Endpoint 
-Por meio do método 
+MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao?Cpf={coloque aqui o cpf do cliente a ser removidoo}'
+
+Por meio do método Delete, no Endpoint descrito acima e usando o cpf do cliente que deve ser removido como parâmetro de query string na url, iremos remover da Base o cliente correspondente.
+
+* Exclusão de pedidos 
+
+MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao?Cpf={coloque aqui o ID do pedido a ser removido}'
