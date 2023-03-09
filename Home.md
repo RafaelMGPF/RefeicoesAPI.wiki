@@ -28,3 +28,9 @@ Nesse Endpoint, temos as informações sobre os pedidos feitos, entre aqueles j�
 
 ![image](https://user-images.githubusercontent.com/127382489/224049683-da8403b6-0df2-48a4-9696-457221c5efc8.png)
 
+2. Manipulação dos dados de negócio
+
+* Exclusão no Banco de Dados
+
+Método DELETE - Endpoint 
+Por meio do método 
