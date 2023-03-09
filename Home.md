@@ -41,7 +41,7 @@ Por meio do método Delete, no Endpoint descrito acima e usando o cpf do cliente
 
 * Exclusão de pedidos 
 
-MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao?idPedido={coloque aqui o ID do pedido a ser removido}'
+MÉTODO DELETE - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Pedido?idPedido={coloque aqui o ID do pedido a ser removido}'
 
 Por meio do método Delete, no Endpoint descrito acima e usando o ID do pedido que deve ser removido como parâmetro de query string na url, iremos remover da Base o pedido correspondente. Em caso de sucesso, o servidor retorna código 200. A inexistência de um pedido com o Id informado será marcada pelo código de resposta 500 no servidor.
 
