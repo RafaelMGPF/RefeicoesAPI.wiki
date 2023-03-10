@@ -16,7 +16,7 @@ Por meio desse Endpoint, é retornada em formato Json a lista com todos os clien
 
 MÉTODO GET - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao'
 
-São disponibilizadas nesse Endpoint informações acerca das opções de prato que constam no cardápio da rede atualmente. Observe o identificador de cada refeição, dado que esse identificador será usado em alguns métodos que manipulam os pedidos dos clientes. As informações trazidas no formato Json são: identificador do prato, nome do prato, preço, proteína e acompanhamento.
+São disponibilizadas nesse Endpoint informações acerca das opções de prato que constam no cardápio da rede atualmente. O identificador da refeição exibido no Json será usado por alguns outros Endpoints da API que manipulam os pedidos dos clientes. As informações trazidas no formato Json são: nome do prato, preço, proteína e acompanhamento, identificador do prato.
 
 ![image](https://user-images.githubusercontent.com/127382489/224048309-fb6bf74d-3a97-4bf4-acfc-711e3bf230b8.png)
 
