@@ -94,6 +94,7 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao R
   "observacoesSobreOPedido": "string",
 
   "idPedido": 0
+
 }
 
 ![image](https://user-images.githubusercontent.com/127382489/224299695-ac7f28fd-e067-42c1-8a80-71763e82e141.png)
