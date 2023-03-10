@@ -57,14 +57,23 @@ Abaixo, segue o formato do Body Request para facilitar o teste da API:
 
 {
   "cpf": "string",
+
   "nomeCompletoCliente": "string",
+
   "email": "string",
+
   "whatsapp": "string",
+
   "endereco": {
+
     "cep": "string",
+
     "numero": 0,
+
     "complemento": "string"
+
   }
+
 }
 
 
