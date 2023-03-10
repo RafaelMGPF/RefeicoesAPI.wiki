@@ -66,7 +66,7 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao R
 
 3. Incorporação de novas informações na Base 
 
-* Incorporação de novos clientes:
+* Incorporação de novos clientes
 
 MÉTODO POST - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente'
 
