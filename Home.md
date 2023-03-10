@@ -73,7 +73,6 @@ Abaixo, segue o formato do Body Request para facilitar o teste da API:
     "complemento": "string"
 
       }
-
 }
 
 
