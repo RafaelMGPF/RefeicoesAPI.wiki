@@ -106,7 +106,29 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao R
 
 MÉTODO POST - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente'
 
-Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. Veja um exemplo de incorporação dos dados de um novo cliente na imagem abaixo. O Cpf colocado nesse Body será o identificador do cliente. Existem algumas regras mínimas de validação dos dados passados que, se forem violadas, farão a API retornar erro 500 (Internal Server Error). Veja quais são essas regras ao final da Wiki.
+Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. Veja um exemplo de incorporação dos dados de um novo cliente na imagem abaixo. O Cpf colocado nesse Body será o identificador do cliente. Existem algumas regras mínimas de validação dos dados passados que, se forem violadas, farão a API retornar erro 500 (Internal Server Error). Veja quais são essas regras ao final da Wiki. Abaixo, segue o formato do Body Request que deve ser usado para facilitar o teste da API:
+
+{
+
+  "cpf": "string",
+
+  "nomeCompletoCliente": "string",
+
+  "email": "string",
+
+  "whatsapp": "string",
+
+  "endereco": {
+
+    "cep": "string",
+
+    "numero": 0,
+
+    "complemento": "string"
+
+  }
+
+}
 
 ![image](https://user-images.githubusercontent.com/127382489/224301606-0385fa75-6cbd-40be-be7c-50f11c84fb86.png)
 
@@ -114,7 +136,17 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao R
 
 MÉTODO POST - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Pedido'
 
-Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. Veja um exemplo de incorporação dos dados de um novo pedido na imagem abaixo. O 'idRefeicao' colocado nesse Body será o identificador da refeição a que se refere o pedido. Existem algumas regras mínimas de validação dos dados passados que, se forem violadas, farão a API retornar erro 500 (Internal Server Error). Veja quais são essas regras ao final da Wiki. Se o identificador da refeição não constar na base, a API também retornará código de erro 500.
+Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. Veja um exemplo de incorporação dos dados de um novo pedido na imagem abaixo. O 'idRefeicao' colocado nesse Body será o identificador da refeição a que se refere o pedido. Existem algumas regras mínimas de validação dos dados passados que, se forem violadas, farão a API retornar erro 500 (Internal Server Error). Veja quais são essas regras ao final da Wiki. Se o identificador da refeição não constar na base, a API também retornará código de erro 500. Abaixo, segue o formato do Body Request que deve ser usado para facilitar o teste da API:
+
+{
+
+  "idRefeicao": 0,
+
+  "cpfCliente": "string",
+
+  "observacoesSobreOPedido": "string"
+
+}
 
 ![image](https://user-images.githubusercontent.com/127382489/224304090-012a4511-bc30-4ff3-bbe1-c386d9d95881.png)
 
