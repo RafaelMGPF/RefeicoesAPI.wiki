@@ -12,7 +12,7 @@ Por meio desse Endpoint, é retornada em formato Json a lista com todos os clien
 
 ![image](https://user-images.githubusercontent.com/127382489/224045720-1a048850-bd87-4d19-97b0-e361eb0fdb5f.png)
 
-* Sobre as opções de refeição servidas na rede.
+* Sobre as opções de refeição servidas na rede
 
 MÉTODO GET - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Refeicao'
 
