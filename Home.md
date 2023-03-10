@@ -56,6 +56,7 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um body ao R
 Abaixo, segue o formato do Body Request para facilitar o teste da API:
 
 {
+
   "cpf": "string",
 
   "nomeCompletoCliente": "string",
@@ -85,6 +86,7 @@ MÉTODO PUT - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsi
 Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. O ID do pedido cujos dados serão atualizados constará nesse Body, sendo o identificador da tupla que deve ser atualizada. Todos os dados passados no Body Request serão entendidos como os novos dados que devem ser associados àquele pedido, conforme mostra o print abaixo, em que foi atualizado o atributo 'observação'. Inconsistência na passagem do ID do pedido resultará em resposta Internal Server Error (Erro 500). Abaixo, segue o formato do Body Request que deve ser usado para teste da API:
 
 {
+
   "idRefeicao": 0,
 
   "cpfCliente": "string",
