@@ -70,6 +70,8 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao R
 
 MÉTODO POST - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente'
 
+Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. Veja um exemplo de incorporação dos dados de um novo cliente na imagem abaixo. O Cpf colocado nesse Body será o identificador do cliente. Existem algumas regras mínimas de validação dos dados passados que, se forem violadas, farão a API retornar erro 500 (Internal Server Error). Veja quais são essas regras ao final da Wiki.
+
 ![image](https://user-images.githubusercontent.com/127382489/224301606-0385fa75-6cbd-40be-be7c-50f11c84fb86.png)
 
 
