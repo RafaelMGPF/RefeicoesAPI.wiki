@@ -28,7 +28,7 @@ Nesse Endpoint, temos as informações sobre os pedidos feitos, entre aqueles j�
 
 ![image](https://user-images.githubusercontent.com/127382489/224049683-da8403b6-0df2-48a4-9696-457221c5efc8.png)
 
-2. Manipulação dos dados de negócio
+2. Manipulação dos dados de negócio pré-existentes
 
 * Exclusão de clientes no Banco de Dados
 
@@ -54,5 +54,28 @@ MÉTODO PUT - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsi
 Nesse caso, além do Método e do Endpoint, precisaremos incorporar um body ao Request, no formato application/json. O Cpf do cliente cujos dados serão atualizados constará nesse body, sendo o identificador da tupla que deve ser atualizada. Todos os dados passados no Body Request serão entendidos como os novos dados que devem ser associados àquele cliente, conforme mostra o print abaixo, em que foi atualizado o whatsapp do cliente de CPF 09523326635. Inconsistências na passagem do Cpf resultarão em resposta Internal Server Error (Erro 500).
 
 ![image](https://user-images.githubusercontent.com/127382489/224065145-1b2e7d46-3277-4ca3-bc35-75cc4630997f.png)
+
+* Atualização de informações cadastradas sobre o Pedido
+
+MÉTODO PUT - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente'
+
+Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao Request, no formato application/json. O ID do pedido cujos dados serão atualizados constará nesse Body, sendo o identificador da tupla que deve ser atualizada. Todos os dados passados no Body Request serão entendidos como os novos dados que devem ser associados àquele pedido, conforme mostra o print abaixo, em que foi atualizado o atributo 'observação'. Inconsistência na passagem do ID do pedido resultará em resposta Internal Server Error (Erro 500).
+
+![image](https://user-images.githubusercontent.com/127382489/224299695-ac7f28fd-e067-42c1-8a80-71763e82e141.png)
+
+
+3. Incorporação de novas informações na Base 
+
+
+
+
+**INFORMAÇÕES ADICIONAIS**
+
+No Banco de Dados da API, foram criadas algumas regras mínimas de validação das informações passadas, a saber:
+CPF: Esse campo foi criado no Banco de Dados com tamanho de 11 caracteres. Passar valores maiores do que esse resultará em erro 500 (Internal Server Error).
+Whatsapp: Campo precisa ter 11 caracteres (DDD de dois dígitos mais o número de celular com nove dígitos). Passar valores maiores do que esse resultará em erro 500 (Internal Server Error).
+CEP: Campo foi criado no Banco de Dados com tamanho de 8 caracteres. Passar valores maiores do que esse resultará em erro 500 (Internal Server Error).
+
+
 
 
