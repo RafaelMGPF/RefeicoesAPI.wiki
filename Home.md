@@ -68,7 +68,10 @@ Nesse caso, além do Método e do Endpoint, precisaremos incorporar um Body ao R
 
 * Incorporação de novos clientes:
 
-MÉTODO POST - ENDPOINT ''
+MÉTODO POST - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Cliente'
+
+![image](https://user-images.githubusercontent.com/127382489/224301606-0385fa75-6cbd-40be-be7c-50f11c84fb86.png)
+
 
 **INFORMAÇÕES ADICIONAIS**
 
