@@ -24,7 +24,7 @@ São disponibilizadas nesse Endpoint informações acerca das opções de prato 
 
 MÉTODO GET - ENDPOINT 'https://refeicoesdorafatesteapi20230309031824.azurewebsites.net/Pedido'
 
-Nesse Endpoint, temos as informações sobre os pedidos feitos, tanto os já concluídos quanto aqueles andamento. Todo pedido pertence, obrigatoriamente, a um único cliente cadastrado na plataforma, identificado pelo 'cpfCliente' no Json. Ainda, todo pedido precisa conter, necessariamente, uma das refeições disponibilizadas no cardápio.
+Nesse Endpoint, temos as informações sobre os pedidos feitos, tanto os já concluídos quanto aqueles em andamento. Todo pedido pertence, obrigatoriamente, a um único cliente cadastrado na plataforma, identificado pelo 'cpfCliente' no Json. Ainda, todo pedido precisa conter, necessariamente, uma das refeições disponibilizadas no cardápio.
 
 ![image](https://user-images.githubusercontent.com/127382489/224049683-da8403b6-0df2-48a4-9696-457221c5efc8.png)
 
